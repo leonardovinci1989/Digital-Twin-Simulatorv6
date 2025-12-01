@@ -1,0 +1,1 @@
+v6 with smaller chart fonts and labels above bars.
